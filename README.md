@@ -17,7 +17,7 @@ Static website mockup for Mynt Accounting.
 
 ## Business Details
 
-- ABN: 50 697 914 739
+- ACN: 700 097 605
 - Registered Tax Agent number: 26363623
 - Email: connect@myntaccounting.com.au
 - Phone: +61 449 655 904
