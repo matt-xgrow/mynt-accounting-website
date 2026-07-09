@@ -19,5 +19,5 @@ Static website mockup for Mynt Accounting.
 
 - ACN: 700 097 605
 - Email: connect@myntaccounting.com.au
-- Phone: +61 449 655 904
+- Phone: +61 418 139 247
 - Location: Sydney, Australia
