@@ -17,7 +17,8 @@ Static website mockup for Mynt Accounting.
 
 ## Business Details
 
-- ACN: 700 097 605
-- Email: connect@myntaccounting.com.au
+- ABN: 59 700 097 605
+- Email: info@myntaccounting.com.au
+- Tax Agent Number: 26373698
 - Phone: +61 418 139 247
 - Location: Sydney, Australia
