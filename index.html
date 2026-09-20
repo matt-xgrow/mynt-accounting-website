@@ -842,6 +842,19 @@
         gap: 12px;
       }
 
+      .footer-credit {
+        width: min(1160px, calc(100% - 40px));
+        margin: 26px auto 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        font-size: 12px;
+        color: rgba(255,255,255,0.45);
+      }
+      .footer-credit a { display: inline-flex; align-items: center; opacity: 0.8; transition: opacity 0.2s ease; }
+      .footer-credit a:hover { opacity: 1; }
+      .footer-credit img { height: 16px; width: auto; }
       .footer-social a {
         display: inline-flex;
         align-items: center;
@@ -1445,6 +1458,12 @@
           </a>
         </div>
       </div>
+        <div class="footer-credit">
+          <span>Website by</span>
+          <a href="https://www.xgrow.com.au" target="_blank" rel="noopener" aria-label="XGROW — Business Automation & Marketing">
+            <img src="assets/xgrow-logo-white.png" alt="XGROW" width="158" height="44" />
+          </a>
+        </div>
     </footer>
 
     <script>
