@@ -1478,6 +1478,29 @@
     </footer>
 
     <script>
+      // GA4 conversions. No-op when gtag is missing. If GA4 is loaded only via
+      // GTM (window.gtag undefined), the same event is pushed to dataLayer.
+      function trackGaEvent(name, params) {
+        try {
+          if (typeof window.gtag === "function") {
+            window.gtag("event", name, params);
+            return;
+          }
+          window.dataLayer = window.dataLayer || [];
+          window.dataLayer.push(Object.assign({ event: name }, params || {}));
+        } catch (err) {}
+      }
+
+      document.addEventListener("click", function (event) {
+        var node = event.target;
+        if (node && node.nodeType !== 1) node = node.parentElement;
+        var link = node && node.closest && node.closest("a");
+        if (!link) return;
+        var href = link.getAttribute("href") || "";
+        if (href.slice(0, 4).toLowerCase() !== "tel:") return;
+        trackGaEvent("click_to_call", { method: "tel" });
+      });
+
       // Mobile hamburger menu toggle.
       (function () {
         const toggle = document.querySelector(".nav-toggle");
@@ -1514,6 +1537,11 @@
         }
         return digits;
       }
+
+      const leadFormNames = {
+        "hero-form": "hero_enquiry",
+        "contact-form": "contact_enquiry",
+      };
 
       document.querySelectorAll(".lead-form").forEach((form) => {
         const phoneInput = form.querySelector('input[name="phone"]');
@@ -1569,6 +1597,10 @@
             if (!response.ok || !result.ok) {
               throw new Error(result.message || "Unable to send enquiry.");
             }
+
+            trackGaEvent("generate_lead", {
+              form_name: leadFormNames[form.id] || "enquiry",
+            });
 
             form.reset();
             if (status) {
