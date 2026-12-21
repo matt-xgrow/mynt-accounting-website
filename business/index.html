@@ -42,6 +42,68 @@
       href="https://fonts.googleapis.com/css2?family=Funnel+Sans:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["AccountingService", "LocalBusiness"],
+      "@id": "https://www.myntaccounting.com.au/#business",
+      "name": "Mynt Accounting",
+      "url": "https://www.myntaccounting.com.au/",
+      "logo": "https://www.myntaccounting.com.au/assets/logo-full.png",
+      "image": "https://www.myntaccounting.com.au/assets/social-preview.jpg",
+      "description": "Business accounting for Australian companies, trusts and sole traders: company and trust setup, BAS and GST, company tax returns, bookkeeping, payroll and advisory.",
+      "email": "info@myntaccounting.com.au",
+      "telephone": "+61418139247",
+      "taxID": "59 700 097 605",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "Tax Agent Number",
+        "value": "26373698"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Sydney",
+        "addressCountry": "AU"
+      },
+      "areaServed": [
+        { "@type": "City", "name": "Sydney" },
+        { "@type": "City", "name": "Gold Coast" },
+        { "@type": "Country", "name": "Australia" }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/mynt.accounting/",
+        "https://www.facebook.com/profile.php?id=61591499700331"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.myntaccounting.com.au/#website",
+      "url": "https://www.myntaccounting.com.au/",
+      "name": "Mynt Accounting",
+      "publisher": { "@id": "https://www.myntaccounting.com.au/#business" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.myntaccounting.com.au/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Business accounting",
+          "item": "https://www.myntaccounting.com.au/business/"
+        }
+      ]
+    }
+  ]
+}
+    </script>
     <style>
       :root {
         --navy: #071a3a;
@@ -1243,6 +1305,17 @@
                 referredBy: data.get("referredBy"),
                 message: data.get("message"),
                 source: "Website - Business Form",
+                utm_source: data.get("utm_source"),
+                utm_medium: data.get("utm_medium"),
+                utm_campaign: data.get("utm_campaign"),
+                utm_term: data.get("utm_term"),
+                utm_content: data.get("utm_content"),
+                gclid: data.get("gclid"),
+                gbraid: data.get("gbraid"),
+                wbraid: data.get("wbraid"),
+                fbclid: data.get("fbclid"),
+                msclkid: data.get("msclkid"),
+                landing_page: data.get("landing_page"),
               }),
             });
             const result = await response.json();
@@ -1272,5 +1345,6 @@
         });
       });
     </script>
+    <script src="/assets/lead-tracking.js"></script>
   </body>
 </html>

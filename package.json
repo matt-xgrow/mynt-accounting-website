@@ -1,0 +1,7 @@
+{
+  "name": "mynt-accounting-website",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/verify-site.js"
+  }
+}

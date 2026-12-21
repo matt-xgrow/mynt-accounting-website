@@ -11,6 +11,20 @@ const LEGACY_REFERRED_BY_VALUES = new Map([
   ["Matt", "Matt Bessa"],
   ["Bessa", "Matt Bessa"],
 ]);
+const ATTRIBUTION_KEYS = [
+  "utm_source",
+  "utm_medium",
+  "utm_campaign",
+  "utm_term",
+  "utm_content",
+  "gclid",
+  "gbraid",
+  "wbraid",
+  "fbclid",
+  "msclkid",
+  "landing_page",
+];
+const MAX_ATTRIBUTION_LENGTH = 256;
 
 function getConfig() {
   const required = [
@@ -37,6 +51,27 @@ function getConfig() {
 
 function cleanString(value) {
   return typeof value === "string" ? value.trim() : "";
+}
+
+function cleanAttributionValue(value) {
+  return cleanString(value)
+    .replace(/[\u0000-\u001F\u007F]/g, "")
+    .slice(0, MAX_ATTRIBUTION_LENGTH);
+}
+
+function parseAttribution(body) {
+  const attribution = {};
+  ATTRIBUTION_KEYS.forEach((key) => {
+    attribution[key] = cleanAttributionValue(body[key]);
+  });
+  return attribution;
+}
+
+function formatAttributionNote(attribution) {
+  const lines = ATTRIBUTION_KEYS.filter((key) => attribution[key]).map(
+    (key) => `${key}: ${attribution[key]}`
+  );
+  return lines.length ? `Attribution:\n${lines.join("\n")}` : "";
 }
 
 function splitName(name) {
@@ -103,6 +138,7 @@ function parseSubmission(body) {
   const source = ALLOWED_LEAD_SOURCES.has(rawSource)
     ? rawSource
     : DEFAULT_LEAD_SOURCE;
+  const attribution = parseAttribution(body);
 
   if (!name) {
     throw new Error("Name is required.");
@@ -124,7 +160,17 @@ function parseSubmission(body) {
     throw new Error("Invalid referred by value.");
   }
 
-  return { name, email, phone, topic, message, taxSituation, referredBy, source };
+  return {
+    name,
+    email,
+    phone,
+    topic,
+    message,
+    taxSituation,
+    referredBy,
+    source,
+    attribution,
+  };
 }
 
 module.exports = async function handler(req, res) {
@@ -144,10 +190,15 @@ module.exports = async function handler(req, res) {
       },
     ];
 
-    if (submission.message) {
+    const attributionNote = formatAttributionNote(submission.attribution);
+    const enquiryMessage = [submission.message, attributionNote]
+      .filter(Boolean)
+      .join("\n\n");
+
+    if (enquiryMessage) {
       customFields.push({
         id: config.enquiryMessageFieldId,
-        field_value: submission.message,
+        field_value: enquiryMessage,
       });
     }
 
