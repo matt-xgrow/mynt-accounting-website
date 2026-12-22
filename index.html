@@ -62,6 +62,103 @@
       href="https://fonts.googleapis.com/css2?family=Funnel+Sans:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["AccountingService", "LocalBusiness"],
+      "@id": "https://www.myntaccounting.com.au/#business",
+      "name": "Mynt Accounting",
+      "url": "https://www.myntaccounting.com.au/",
+      "logo": "https://www.myntaccounting.com.au/assets/logo-full.png",
+      "image": "https://www.myntaccounting.com.au/assets/social-preview.jpg",
+      "description": "Mynt Accounting helps Australian businesses and individuals with tax, compliance, bookkeeping, payroll and clear advisory support.",
+      "email": "info@myntaccounting.com.au",
+      "telephone": "+61418139247",
+      "taxID": "59 700 097 605",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "Tax Agent Number",
+        "value": "26373698"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Sydney",
+        "addressCountry": "AU"
+      },
+      "areaServed": [
+        { "@type": "City", "name": "Sydney" },
+        { "@type": "City", "name": "Gold Coast" },
+        { "@type": "Country", "name": "Australia" }
+      ],
+      "founder": {
+        "@type": "Person",
+        "name": "Tejas Dhami"
+      },
+      "sameAs": [
+        "https://www.instagram.com/mynt.accounting/",
+        "https://www.facebook.com/profile.php?id=61591499700331"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.myntaccounting.com.au/#website",
+      "url": "https://www.myntaccounting.com.au/",
+      "name": "Mynt Accounting",
+      "publisher": { "@id": "https://www.myntaccounting.com.au/#business" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.myntaccounting.com.au/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you work with clients outside Sydney?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Mynt is based in Sydney and the Gold Coast and can support clients across Australia using online meetings and cloud accounting tools."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you help if my records are messy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We can review where things stand, identify gaps and create a clear cleanup plan before lodgement or reporting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you support Xero?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We can help with Xero setup, review, cleanup and practical workflows for ongoing bookkeeping."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I send before the first call?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A short summary of what you need is enough. We will ask for specific documents after we understand your situation."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
     <style>
       :root {
         --navy: #071a3a;
@@ -1615,6 +1712,17 @@
                 referredBy: data.get("referredBy"),
                 message: data.get("message"),
                 source: "Website - Home Page Form",
+                utm_source: data.get("utm_source"),
+                utm_medium: data.get("utm_medium"),
+                utm_campaign: data.get("utm_campaign"),
+                utm_term: data.get("utm_term"),
+                utm_content: data.get("utm_content"),
+                gclid: data.get("gclid"),
+                gbraid: data.get("gbraid"),
+                wbraid: data.get("wbraid"),
+                fbclid: data.get("fbclid"),
+                msclkid: data.get("msclkid"),
+                landing_page: data.get("landing_page"),
               }),
             });
             const result = await response.json();
@@ -1647,5 +1755,6 @@
       });
 
     </script>
+    <script src="assets/lead-tracking.js"></script>
   </body>
 </html>

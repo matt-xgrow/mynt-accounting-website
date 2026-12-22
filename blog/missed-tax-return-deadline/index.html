@@ -1222,6 +1222,44 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": ["AccountingService", "LocalBusiness"],
+      "@id": "https://www.myntaccounting.com.au/#business",
+      "name": "Mynt Accounting",
+      "url": "https://www.myntaccounting.com.au/",
+      "logo": "https://www.myntaccounting.com.au/assets/logo-full.png",
+      "image": "https://www.myntaccounting.com.au/assets/social-preview.jpg",
+      "description": "Mynt Accounting helps Australian businesses and individuals with tax, compliance, bookkeeping, payroll and clear advisory support.",
+      "email": "info@myntaccounting.com.au",
+      "telephone": "+61418139247",
+      "taxID": "59 700 097 605",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "Tax Agent Number",
+        "value": "26373698"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Sydney",
+        "addressCountry": "AU"
+      },
+      "areaServed": [
+        { "@type": "City", "name": "Sydney" },
+        { "@type": "City", "name": "Gold Coast" },
+        { "@type": "Country", "name": "Australia" }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/mynt.accounting/",
+        "https://www.facebook.com/profile.php?id=61591499700331"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.myntaccounting.com.au/#website",
+      "url": "https://www.myntaccounting.com.au/",
+      "name": "Mynt Accounting",
+      "publisher": { "@id": "https://www.myntaccounting.com.au/#business" }
+    },
+    {
       "@type": "BlogPosting",
       "headline": "Missed the 31 October Tax Deadline? What to Do Now",
       "description": "Missed the 31 October tax return deadline? What it means, when penalties may apply, and how a registered tax agent can help you get up to date.",
@@ -1520,5 +1558,6 @@
         }
       })();
     </script>
+    <script src="/assets/lead-tracking.js"></script>
   </body>
 </html>

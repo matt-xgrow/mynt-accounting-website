@@ -1,0 +1,50 @@
+# Mynt Accounting
+
+> Mynt Accounting helps Australian businesses and individuals with tax, compliance, bookkeeping, payroll and clear advisory support. The firm is based in Sydney and the Gold Coast and supports clients across Australia.
+
+Mynt Accounting is a chartered accounting and registered tax agent practice. The website describes the firm as helping Australian businesses and individuals stay compliant, understand their numbers and make confident financial decisions.
+
+## Business details
+
+- Legal / trading name: Mynt Accounting
+- Tagline: A leap forward.
+- ABN: 59 700 097 605
+- Registered Tax Agent Number: 26373698
+- Principal accountant: Tejas Dhami, CA (ANZ), CA (ICAI), Registered Tax Agent
+- Email: info@myntaccounting.com.au
+- Phone: +61 418 139 247
+- Location: Sydney and the Gold Coast, Australia
+- Service area: Australia-wide, including online meetings and cloud accounting tools
+- Website: https://www.myntaccounting.com.au/
+
+## Services
+
+- Tax returns and compliance for individuals, sole traders, companies and trusts, including income tax returns, tax planning and ATO correspondence
+- BAS, GST and bookkeeping, including BAS preparation, GST reporting and monthly bookkeeping
+- Business accounting, including management reports, cash flow clarity and year-end accounts
+- Payroll and super, including Single Touch Payroll, superannuation checks and employee setup
+- Xero setup and cleanup, including chart of accounts and data cleanup
+- Advisory and planning, including business structure, profit improvement and decision support
+- Company and trust setup, including company registration, trust establishment, ABN, TFN and GST setup, and structure advice
+- Company, trust and partnership tax returns
+- Personal tax returns, including an EOFY offer for simple PAYG salary and wage returns from $99, with the final fee confirmed before work starts
+
+## Canonical URLs
+
+- Home: https://www.myntaccounting.com.au/
+- Business accounting: https://www.myntaccounting.com.au/business/
+- Personal tax returns: https://www.myntaccounting.com.au/personal-tax-return/
+- Blog: https://www.myntaccounting.com.au/blog/
+- Missed tax return deadline guide: https://www.myntaccounting.com.au/blog/missed-tax-return-deadline/
+
+## Contact
+
+- Email: info@myntaccounting.com.au
+- Phone: +61 418 139 247
+- Enquiry forms on the home, business and personal tax pages
+- Consultation booking: https://api.leadconnectorhq.com/widget/bookings/strategy-call-mynt
+
+## Social
+
+- Instagram: https://www.instagram.com/mynt.accounting/
+- Facebook: https://www.facebook.com/profile.php?id=61591499700331
