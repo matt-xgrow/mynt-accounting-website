@@ -3,7 +3,12 @@
   "redirects": [
     {
       "source": "/:path(.*)",
-      "has": [{ "type": "host", "value": "myntaccounting.com.au" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "myntaccounting.com.au"
+        }
+      ],
       "destination": "https://www.myntaccounting.com.au/:path*",
       "permanent": true
     },
@@ -31,6 +36,15 @@
         {
           "key": "X-Robots-Tag",
           "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000, stale-while-revalidate=86400"
         }
       ]
     }

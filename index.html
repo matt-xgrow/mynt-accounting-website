@@ -60,9 +60,31 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Funnel+Sans:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
+      rel="preload"
+      as="image"
+      href="assets/accounting-desk-mobile.webp"
+      media="(max-width: 768px)"
+      fetchpriority="high"
     />
+    <link
+      rel="preload"
+      as="image"
+      href="assets/accounting-desk.webp"
+      media="(min-width: 769px)"
+      fetchpriority="high"
+    />
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Funnel+Sans:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap"
+      onload="this.onload=null;this.rel='stylesheet'"
+    />
+    <noscript>
+      <link
+        href="https://fonts.googleapis.com/css2?family=Funnel+Sans:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+      />
+    </noscript>
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -335,7 +357,7 @@
         color: var(--white);
         background:
           linear-gradient(90deg, rgba(7, 23, 63, 0.96) 0%, rgba(7, 23, 63, 0.88) 56%, rgba(7, 23, 63, 0.62) 100%),
-          url("assets/accounting-desk.jpg") center right / cover no-repeat;
+          url("assets/accounting-desk.webp") center right / cover no-repeat;
         display: flex;
         align-items: center;
       }
@@ -1074,7 +1096,7 @@
           padding: 32px 0 36px;
           background:
             linear-gradient(180deg, rgba(7, 23, 63, 0.97) 0%, rgba(7, 23, 63, 0.92) 100%),
-            url("assets/accounting-desk.jpg") center / cover no-repeat;
+            url("assets/accounting-desk-mobile.webp") center / cover no-repeat;
         }
 
         .hero-content {
@@ -1161,7 +1183,7 @@
     <header class="site-header">
       <nav class="nav" aria-label="Primary navigation">
         <a class="brand" href="#top" aria-label="Mynt Accounting home">
-          <img src="assets/logo-full.png" alt="Mynt Accounting" />
+          <img src="assets/logo-full.webp" alt="Mynt Accounting" width="400" height="148" decoding="async" />
         </a>
         <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-menu">
           <span></span><span></span><span></span>
@@ -1380,7 +1402,7 @@
             </ul>
           </div>
           <div class="image-frame">
-            <img src="assets/business-card-mockup.jpg" alt="Mynt Accounting branded business cards" />
+            <img src="assets/business-card-mockup.webp" alt="Mynt Accounting branded business cards" width="640" height="405" loading="lazy" decoding="async" />
           </div>
         </div>
       </section>
@@ -1395,7 +1417,7 @@
           <div class="accountant-layout">
             <div class="team-grid">
               <article class="plain-card team-member">
-                <img src="assets/tejas-dhami.jpg" alt="Tejas Dhami" />
+                <img src="assets/tejas-dhami.webp" alt="Tejas Dhami" width="480" height="480" loading="lazy" decoding="async" />
                 <div class="team-member-body">
                   <h3>Tejas Dhami</h3>
                   <p class="role">Director &amp; Principal Accountant</p>
@@ -1403,7 +1425,7 @@
                 </div>
               </article>
               <article class="plain-card team-member">
-                <img src="assets/matt-bessa.jpg" alt="Matt Bessa" />
+                <img src="assets/matt-bessa.webp" alt="Matt Bessa" width="480" height="480" loading="lazy" decoding="async" />
                 <div class="team-member-body">
                   <h3>Matt Bessa</h3>
                   <p class="role">Marketing &amp; Relationships Director</p>
@@ -1595,7 +1617,7 @@
         <div class="footer-credit">
           <span>Website by</span>
           <a href="https://www.xgrow.com.au" target="_blank" rel="noopener" aria-label="XGROW — Business Automation & Marketing">
-            <img src="assets/xgrow-logo-white.png" alt="XGROW" width="158" height="44" />
+            <img src="assets/xgrow-logo-white.png" alt="XGROW" width="158" height="44" loading="lazy" decoding="async" />
           </a>
         </div>
     </footer>
